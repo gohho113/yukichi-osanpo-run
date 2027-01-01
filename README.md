@@ -24,4 +24,4 @@ Wikimedia Commonsの写真を、切り抜き、つなぎ合わせ、色の変更
 - 栗山 栗山駅: [サボテンのはり](https://commons.wikimedia.org/wiki/File:Hokkaido_Kuriyama_Station_20250207.jpg)（[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）
 - 栗山 小林酒造: [100yen](https://commons.wikimedia.org/wiki/File:Kobayashi_brewing1.JPG)（[CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/)）
 
-ゆきち、カルちゃん、ゴールの2匹の写真（`yukichi*.webp`、`karu*.webp`、`guest-*.webp`）とゲーム本体は、このライセンスにふくみません。
+ゆきち、カルちゃん、ゴール後の写真（`yukichi*.webp`、`karu*.webp`、`guest-*.webp`）とゲーム本体は、このライセンスにふくみません。
