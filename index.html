@@ -562,7 +562,7 @@ let shownAt=-9;
 function begin(){if(state==='result'&&clock-shownAt<.55)return;audio();reset();state='play';beat=0;SFX.bark(2);if(hello>0)SFX.nya(.45);show();hud(true)}
 function over(){state='over';overT=0;speed=0;fever=0;hold=false;SFX.over();buzz(120)}
 // ゴールした（様似と追分は、ゴールのあとに写真の犬がむかえにくる）
-const GUEST={umi:{src:'guest-umi.webp',alt:'ダックスフンド'},kinjo:{src:'guest-kinjo.webp',alt:'コーギー',edge:1,pos:'50% 46%',say:['やまを','見習え！']}};
+const GUEST={umi:{src:'guest-umi.webp',alt:'ダックスフンド',say:['顔がでかい','犬だ！']},kinjo:{src:'guest-kinjo.webp',alt:'コーギー',edge:1,pos:'50% 46%',say:['やまを','見習え！']}};
 GUEST.yoru={src:'guest-yoru.webp',alt:'ねているゆきちの写真',photo:1,pos:'50% 40%',say:['いっぱい','遊んだな〜！！']};
 GUEST.mori={src:'guest-mori.webp',alt:'ゆきちをだっこしている写真',photo:1,pos:'50% 30%'}; // 人の顔を出すことは本人に確認ずみ（1/1）
 for(const k in GUEST){const q=GUEST[k];q.pic=new Image();q.pic.onload=()=>{q.ok=true};q.pic.src=q.src}
